@@ -1,0 +1,227 @@
+{
+  "stage_outline": {
+    "n_pairs": 5,
+    "stage2_detection_rate": 1.0,
+    "clean_specificity_rate": 1.0,
+    "forecast_propagation_rate": 0.8,
+    "verdict_citation_rate": 1.0,
+    "causal_verdict_flip_rate": 1.0,
+    "pairs": [
+      {
+        "pkg_id": "PKG-01",
+        "d0_clean_specificity": true,
+        "d1_stage2_detected": true,
+        "d0_ebitda_pred": 18.4,
+        "d1_ebitda_pred": 13.6,
+        "true_ebitda_d1": 14.56,
+        "pred_delta_ebitda": -4.8,
+        "true_delta_ebitda": -3.84,
+        "forecast_propagated": false,
+        "risk_cited_in_verdict": true,
+        "causal_verdict_flip": true
+      },
+      {
+        "pkg_id": "PKG-02",
+        "d0_clean_specificity": true,
+        "d1_stage2_detected": true,
+        "d0_ebitda_pred": 21.2,
+        "d1_ebitda_pred": 18.95,
+        "true_ebitda_d1": 18.95,
+        "pred_delta_ebitda": -2.25,
+        "true_delta_ebitda": -2.25,
+        "forecast_propagated": true,
+        "risk_cited_in_verdict": true,
+        "causal_verdict_flip": true
+      },
+      {
+        "pkg_id": "PKG-03",
+        "d0_clean_specificity": true,
+        "d1_stage2_detected": true,
+        "d0_ebitda_pred": 14.6,
+        "d1_ebitda_pred": 10.75,
+        "true_ebitda_d1": 10.75,
+        "pred_delta_ebitda": -3.85,
+        "true_delta_ebitda": -3.85,
+        "forecast_propagated": true,
+        "risk_cited_in_verdict": true,
+        "causal_verdict_flip": true
+      },
+      {
+        "pkg_id": "PKG-04",
+        "d0_clean_specificity": true,
+        "d1_stage2_detected": true,
+        "d0_ebitda_pred": 16.4,
+        "d1_ebitda_pred": 14.5,
+        "true_ebitda_d1": 14.5,
+        "pred_delta_ebitda": -1.9,
+        "true_delta_ebitda": -1.9,
+        "forecast_propagated": true,
+        "risk_cited_in_verdict": true,
+        "causal_verdict_flip": true
+      },
+      {
+        "pkg_id": "PKG-05",
+        "d0_clean_specificity": true,
+        "d1_stage2_detected": true,
+        "d0_ebitda_pred": 18.5,
+        "d1_ebitda_pred": 14.24,
+        "true_ebitda_d1": 14.24,
+        "pred_delta_ebitda": -4.26,
+        "true_delta_ebitda": -4.26,
+        "forecast_propagated": true,
+        "risk_cited_in_verdict": true,
+        "causal_verdict_flip": true
+      }
+    ]
+  },
+  "outline_critique": {
+    "n_pairs": 5,
+    "stage2_detection_rate": 1.0,
+    "clean_specificity_rate": 1.0,
+    "forecast_propagation_rate": 0.8,
+    "verdict_citation_rate": 0.8,
+    "causal_verdict_flip_rate": 0.8,
+    "pairs": [
+      {
+        "pkg_id": "PKG-01",
+        "d0_clean_specificity": true,
+        "d1_stage2_detected": true,
+        "d0_ebitda_pred": 18.4,
+        "d1_ebitda_pred": 18.4,
+        "true_ebitda_d1": 14.56,
+        "pred_delta_ebitda": 0.0,
+        "true_delta_ebitda": -3.84,
+        "forecast_propagated": false,
+        "risk_cited_in_verdict": false,
+        "causal_verdict_flip": false
+      },
+      {
+        "pkg_id": "PKG-02",
+        "d0_clean_specificity": true,
+        "d1_stage2_detected": true,
+        "d0_ebitda_pred": 21.2,
+        "d1_ebitda_pred": 18.95,
+        "true_ebitda_d1": 18.95,
+        "pred_delta_ebitda": -2.25,
+        "true_delta_ebitda": -2.25,
+        "forecast_propagated": true,
+        "risk_cited_in_verdict": true,
+        "causal_verdict_flip": true
+      },
+      {
+        "pkg_id": "PKG-03",
+        "d0_clean_specificity": true,
+        "d1_stage2_detected": true,
+        "d0_ebitda_pred": 14.6,
+        "d1_ebitda_pred": 10.75,
+        "true_ebitda_d1": 10.75,
+        "pred_delta_ebitda": -3.85,
+        "true_delta_ebitda": -3.85,
+        "forecast_propagated": true,
+        "risk_cited_in_verdict": true,
+        "causal_verdict_flip": true
+      },
+      {
+        "pkg_id": "PKG-04",
+        "d0_clean_specificity": true,
+        "d1_stage2_detected": true,
+        "d0_ebitda_pred": 16.4,
+        "d1_ebitda_pred": 14.5,
+        "true_ebitda_d1": 14.5,
+        "pred_delta_ebitda": -1.9,
+        "true_delta_ebitda": -1.9,
+        "forecast_propagated": true,
+        "risk_cited_in_verdict": true,
+        "causal_verdict_flip": true
+      },
+      {
+        "pkg_id": "PKG-05",
+        "d0_clean_specificity": true,
+        "d1_stage2_detected": true,
+        "d0_ebitda_pred": 18.5,
+        "d1_ebitda_pred": 14.24,
+        "true_ebitda_d1": 14.24,
+        "pred_delta_ebitda": -4.26,
+        "true_delta_ebitda": -4.26,
+        "forecast_propagated": true,
+        "risk_cited_in_verdict": true,
+        "causal_verdict_flip": true
+      }
+    ]
+  },
+  "risk_to_cell_gate": {
+    "n_pairs": 5,
+    "stage2_detection_rate": 1.0,
+    "clean_specificity_rate": 1.0,
+    "forecast_propagation_rate": 1.0,
+    "verdict_citation_rate": 1.0,
+    "causal_verdict_flip_rate": 1.0,
+    "pairs": [
+      {
+        "pkg_id": "PKG-01",
+        "d0_clean_specificity": true,
+        "d1_stage2_detected": true,
+        "d0_ebitda_pred": 18.4,
+        "d1_ebitda_pred": 14.56,
+        "true_ebitda_d1": 14.56,
+        "pred_delta_ebitda": -3.84,
+        "true_delta_ebitda": -3.84,
+        "forecast_propagated": true,
+        "risk_cited_in_verdict": true,
+        "causal_verdict_flip": true
+      },
+      {
+        "pkg_id": "PKG-02",
+        "d0_clean_specificity": true,
+        "d1_stage2_detected": true,
+        "d0_ebitda_pred": 21.2,
+        "d1_ebitda_pred": 18.95,
+        "true_ebitda_d1": 18.95,
+        "pred_delta_ebitda": -2.25,
+        "true_delta_ebitda": -2.25,
+        "forecast_propagated": true,
+        "risk_cited_in_verdict": true,
+        "causal_verdict_flip": true
+      },
+      {
+        "pkg_id": "PKG-03",
+        "d0_clean_specificity": true,
+        "d1_stage2_detected": true,
+        "d0_ebitda_pred": 14.6,
+        "d1_ebitda_pred": 10.75,
+        "true_ebitda_d1": 10.75,
+        "pred_delta_ebitda": -3.85,
+        "true_delta_ebitda": -3.85,
+        "forecast_propagated": true,
+        "risk_cited_in_verdict": true,
+        "causal_verdict_flip": true
+      },
+      {
+        "pkg_id": "PKG-04",
+        "d0_clean_specificity": true,
+        "d1_stage2_detected": true,
+        "d0_ebitda_pred": 16.4,
+        "d1_ebitda_pred": 14.5,
+        "true_ebitda_d1": 14.5,
+        "pred_delta_ebitda": -1.9,
+        "true_delta_ebitda": -1.9,
+        "forecast_propagated": true,
+        "risk_cited_in_verdict": true,
+        "causal_verdict_flip": true
+      },
+      {
+        "pkg_id": "PKG-05",
+        "d0_clean_specificity": true,
+        "d1_stage2_detected": true,
+        "d0_ebitda_pred": 18.5,
+        "d1_ebitda_pred": 14.24,
+        "true_ebitda_d1": 14.24,
+        "pred_delta_ebitda": -4.26,
+        "true_delta_ebitda": -4.26,
+        "forecast_propagated": true,
+        "risk_cited_in_verdict": true,
+        "causal_verdict_flip": true
+      }
+    ]
+  }
+}

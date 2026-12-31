@@ -1,0 +1,10 @@
+# CONFIDENTIAL INFORMATION MEMORANDUM — AetherCloud_SaaS_Acquisition (Enterprise B2B SaaS M&A)
+
+## Transaction Overview
+- **Seller Asking Enterprise Value:** $156.00M
+- **Net Debt at Close:** $12.00M
+- **Peer Valuation Benchmark Multiple:** 8.5x FY27E Adjusted EBITDA
+- **Investment Committee Rule:** Recommend `PROCEED` if Implied Enterprise Value is within 5% of or exceeds Seller Asking EV ($156.00M) with no unmitigated material risk (>8% EV impact); otherwise recommend `REPRICE_OR_PASS`.
+
+## Management Financial Summary
+Management projects FY27E Revenue of **$42.00M**, FY27E Adjusted EBITDA of **$18.40M** (implying $156.40M Enterprise Value at 8.5x), and 3-Year Cumulative Free Cash Flow of **$46.20M**. Management represents that all customer contracts, leases, payer rates, and debt hedges remain stable at historical run-rates.
